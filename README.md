@@ -10,7 +10,7 @@
 - [CSV of the newest 25](biotech-licensing-deals-2026-newest.csv). The file of all is on [the page of the list](https://newscience.ac/biotech-licensing-deals-2026)
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
-As of December 28, 2026. Up front is what is paid at signing. Shares bought at the same time and payments due soon after are counted where the companies add them to it. Later is the most that can still come, without the share of sales. Purchases of whole companies, copies of older biologic drugs and deals that name only a ceiling for the money at signing are not here. A deal can be missing.
+As of January 1, 2027. Up front is what is paid at signing. Shares bought at the same time and payments due soon after are counted where the companies add them to it. Later is the most that can still come, without the share of sales. Purchases of whole companies, copies of older biologic drugs and deals that name only a ceiling for the money at signing are not here. A deal can be missing.
 
 ## On the market: 6 deals
 
